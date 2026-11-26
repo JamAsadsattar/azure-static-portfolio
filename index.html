@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Asad Sattar — Portfolio</title>
+  <meta name="description" content="Portfolio website of Asad Sattar — front-end learner & graphic designer." />
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- External CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <div class="container nav">
+      <div class="brand">Asad <span>Sattar</span></div>
+      <nav>
+        <ul>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div>
+        <div class="kicker">Front-End Learner & Graphic Designer</div>
+        <h1 class="title">Hi, I'm <strong>Asad Sattar</strong> — I build clean, simple web experiences while learning in public.</h1>
+        <p class="lead">I'm currently focused on front-end web development (HTML, CSS, and JavaScript) and improving every day through hands-on projects and tutorials. I also enjoy designing striking thumbnails and visuals as a graphic designer.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">See My Projects</a>
+          <a class="btn" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <div class="headshot-wrap">
+        <div class="glow"></div>
+        <figure class="headshot">
+          <!-- Replace with your real photo file (keep it in same folder) -->
+          <img src="PROFILE.PNG.png" alt="Portrait of Asad Sattar" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2 class="section-title">About</h2>
+      <p class="section-lead">A short introduction and my core strengths.</p>
+      <div class="about">
+        <div class="card">
+          <h3>Who I Am</h3>
+          <p>I'm Asad Sattar — a learner-driven front-end developer and graphic designer. I enjoy turning ideas into neat, responsive user interfaces and polishing them with thoughtful visuals. My goal is to master modern front-end practices and build real projects that people actually use.</p>
+          <p>Beyond coding, I practice graphic design and content creation, which helps me communicate concepts clearly and present projects professionally.</p>
+        </div>
+        <div class="card">
+          <h3>What I'm Learning</h3>
+          <ul>
+            <li>Writing clean, accessible HTML and modern, responsive CSS</li>
+            <li>Core JavaScript for interactivity and simple games</li>
+            <li>Practical UI/UX basics and consistent visual systems</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS -->
+    <section id="skills">
+      <h2 class="section-title">Skills</h2>
+      <p class="section-lead">A mix of development and design tools I use.</p>
+      <div class="skills">
+        <div class="skill"><strong>HTML5</strong><br><span class="muted">Semantic, accessible structure</span></div>
+        <div class="skill"><strong>CSS3</strong><br><span class="muted">Responsive layouts, animations</span></div>
+        <div class="skill"><strong>JavaScript (Basics)</strong><br><span class="muted">DOM, events, simple games</span></div>
+        <div class="skill"><strong>Graphic Design</strong><br><span class="muted">Thumbnails, layouts, branding</span></div>
+        <div class="skill"><strong>Canva</strong><br><span class="muted">Fast visual design</span></div>
+        <div class="skill"><strong>Git & GitHub</strong><br><span class="muted">Version control</span></div>
+      </div>
+    </section>
+
+    <!-- PROJECTS -->
+    <section id="projects">
+      <h2 class="section-title">Projects</h2>
+      <p class="section-lead">A few things I’ve built while learning.</p>
+      <div class="projects">
+
+        <article class="project">
+          <img src="recipeEapp.png" alt="Screenshot of Recipe App">
+          <h3>Recipe App</h3>
+          <p>A simple recipe manager that lets you list ingredients and steps, organize recipes, and explore new dishes. Built to practice clean UI and basic data structures.</p>
+          <a class="link" href="#" aria-disabled="true">Link / Demo (add later)</a>
+        </article>
+
+        <article class="project">
+          <img src="portfolio.png" alt="Screenshot of Portfolio Website">
+          <h3>Portfolio Website</h3>
+          <p>This site you’re viewing — a clean, responsive portfolio created with only HTML and CSS, inspired by a tutorial design and customized with my content.</p>
+          <a class="link" href="#" aria-disabled="true">Link / Repo (add later)</a>
+        </article>
+
+        <article class="project">
+          <img src="snakegame.png.png" alt="Screenshot of Snake Game">
+          <h3>Snake Game</h3>
+          <p>A classic Snake game implemented to practice JavaScript fundamentals: keyboard input, grid movement, collision logic, and game loops.</p>
+          <a class="link" href="#" aria-disabled="true">Play / Code (add later)</a>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2 class="section-title" style="color: blueviolet;">Contact</h2>
+      <p class="section-lead">Feel free to reach out for collaboration or feedback.</p>
+      <div class="contact-list">
+        <div class="contact-item"><strong>Email:</strong> <a href="mailto:asadjam400@gmail.com">asadjam400@gmail.com</a></div>
+        <div class="contact-item"><strong>WhatsApp:</strong> <a href="https://wa.me/923219235742" target="_blank" rel="noopener">+92 321 9235742</a></div>
+        <div class="contact-item"><strong>Instagram:</strong> <a href="https://www.instagram.com/jamasad95" target="_blank" rel="noopener">@jamasad95</a></div>
+        <div class="contact-item"><strong>Facebook:</strong> <a href="https://www.facebook.com/share/1A3qmmyEeo/" target="_blank" rel="noopener">View Profile</a></div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container">© <span id="y"></span> Asad Sattar. All rights reserved.</div>
+  </footer>
+
+  <script>
+    document.getElementById('y').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
