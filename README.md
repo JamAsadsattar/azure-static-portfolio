@@ -1,4 +1,3 @@
-# azure-static-portfolio
 # Azure Static Portfolio
 
 A personal portfolio website built with HTML and CSS and hosted on **Microsoft Azure Blob Storage** using static website hosting for DecodeLabs Cloud Computing Project 1 (The Global Launch).
